@@ -1,8 +1,8 @@
 ## **Privacy Policy**
-This privacy policy applies to the HidayaBot that was created by TheReaper . This page is used to inform visitors and users regarding my policies with the collection and use if anyone decided to use my Service..
+This privacy policy applies to the HidayaBot that was created by TheReaper . This page is used to inform visitors and users regarding my policies with the collection and use if anyone decided to use my Service. The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, unless otherwise defined in this Privacy Policy.
 
 
-**Information Collection and Use**
+## **Information Collection and Use**
 HidayaBot does not collect or use any personal information.
 
 
